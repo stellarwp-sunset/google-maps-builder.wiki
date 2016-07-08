@@ -6,7 +6,7 @@ In version 2.1+ the plugin architecture changed structures in such a way that it
 - [Pro](https://github.com/WordImpress/Maps-Builder-Pro)
 - [Core](https://github.com/WordImpress/Maps-Builder-Core)
 
-**How it Works ** 
+**How it Works** 
 
 All code that is shared between FREE and PRO is contained within [the Core library](https://github.com/WordImpress/Maps-Builder-Core). This is kept in sync via Composer which performs a Git checkout for the core repo when you setup for development.
 
