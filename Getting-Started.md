@@ -1,6 +1,8 @@
 Maps Builder consists of Free and Pro versions. In the past, to make a change in both plugins you had to make your changes in 2 locations, often times copying and pasting your code from one repo to the other. This was prone to errors, cumbersome, and time consuming.
 
-In version 2.1+ the plugin architecture changed structures in such a way that it makes it possible to make changes in both versions without having to copy-and-paste your changes from one to the other. The plugin now consists of the following repositories:
+In version 2.1+ the plugin architecture changed structures in such a way that it makes it possible to make changes in both versions without having to copy-and-paste your changes from one to the other. 
+
+The plugin consists of the following repositories:
 
 - [Free](https://github.com/WordImpress/Google-Maps-Builder)
 - [Pro](https://github.com/WordImpress/Maps-Builder-Pro)
