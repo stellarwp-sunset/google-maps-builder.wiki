@@ -1,4 +1,8 @@
-In order to works with this plugin, you must have Node, Grunt, Gulp and Composer installed. These are one time steps.
+In order to works with this plugin, you must have Node, Grunt, Gulp and Composer installed. 
+
+##Environment Setup
+
+If you're using VVV or Pressmatic then you most likely won't need to perform these are one time steps. If not, you may need to perform the following:
 
 * If not already install on your computer, install Node, NPM, and grunt-cli globally if not already installed.
     * [https://github.com/joyent/node/wiki/installing-node.js-via-package-manager](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager)
@@ -11,12 +15,20 @@ In order to works with this plugin, you must have Node, Grunt, Gulp and Composer
 * Install Gulp
     * `npm install --global gulp-cli`
     * [https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md)
-* Install node modules for Grunt and Gulp
-    * `cd Maps-Builder-Pro`
-    * `npm install`
-    * On OSX you probably need to use `sudo npm install`
-* Run `grunt setup-dev`
 
+##Localhost
+
+When working with Maps Builder it's useful to have a separate environment for Free vs Pro. For instance, free development would take place on `mapsbuilderfree.dev` while pro development on `mapsbuilderpro.dev`. 
+
+* Clone the appropriate repository
+    * If working on Free, clone the **Free** repository to `wp-content/plugins/google-maps-builder`
+    * If working on Pro, clone the **Pro** repository to `wp-content/plugins/google-maps-builder-pro/`
+* Install node modules for Grunt and Gulp
+    * Fire up terminal and `cd `wp-content/plugins/` followed by the free/pro directory
+    * Run `npm install`
+    * On OSX you may need to use `sudo npm install`
+* Run `grunt setup-dev`
+    * This will run composer and pull down the Core repository 
 ## Special Note on OS X El Capitan‎
 For some reason there is no "/usr/local/bin/" by default in OSX now.
 Be sure to check if it exsists:
