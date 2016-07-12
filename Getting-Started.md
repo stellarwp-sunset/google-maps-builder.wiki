@@ -4,7 +4,7 @@ Maps Builder is a WordPress plugin that has both free and pro versions. In the p
 
 In version 2.1+ the plugin architecture changed in such a way that it makes it possible to make changes in both versions without having to copy-and-paste your changes from one to the other. 
 
-The plugin consists of the following repositories:
+**The Repository**
 
 - [Free](https://github.com/WordImpress/Google-Maps-Builder)
 - [Core](https://github.com/WordImpress/Maps-Builder-Core)
