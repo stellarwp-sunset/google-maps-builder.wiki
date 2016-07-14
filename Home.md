@@ -1,5 +1,14 @@
 Welcome to the Maps Builder wiki! This plugin is the most flexible, robust, and easy to use WordPress plugin for creating powerful Google Maps directly on your website.
 
+## Collaborators
+This repo by itself will not do anything. We have separated Maps Builder into 3 repos:
+* Core
+* Free
+* Pro
+
+In order to help collaborate, you'll need to setup your environment to merge these repos appropriately. 
+
+[Detailed steps to do this are here](https://github.com/WordImpress/Google-Maps-Builder/wiki/Development-Environment-Setup).
 ##Useful Links
 
 * [Demo Website](http://mapsbuilder.wordimpress.com/)
