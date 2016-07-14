@@ -24,7 +24,7 @@ When working with Maps Builder it's useful to have a separate environment for Fr
     * If working on [Free](https://github.com/WordImpress/Google-Maps-Builder), clone the **Free** repository to `wp-content/plugins/google-maps-builder`
     * If working on [Pro](https://github.com/WordImpress/Maps-Builder-Pro), clone the **Pro** repository to `wp-content/plugins/google-maps-builder-pro/`
 * Install node modules for Grunt and Gulp
-    * Fire up terminal and `cd `wp-content/plugins/` followed by the free/pro directory
+    * Fire up terminal and `cd wp-content/plugins/` followed by the free/pro directory
     * Run `npm install`
     * On OSX you may need to use `sudo npm install`
 * Run `grunt setup-dev`
