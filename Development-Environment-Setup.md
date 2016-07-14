@@ -29,6 +29,7 @@ When working with Maps Builder it's useful to have a separate environment for Fr
     * On OSX you may need to use `sudo npm install`
 * Run `grunt setup-dev`
     * This will run composer and pull down the Core repository 
+
 ## Special Note on OS X El Capitan‎
 For some reason there is no "/usr/local/bin/" by default in OSX now.
 Be sure to check if it exsists:
