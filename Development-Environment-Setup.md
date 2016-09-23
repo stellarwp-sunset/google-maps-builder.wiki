@@ -1,4 +1,4 @@
-In order to works with this plugin, you must have Node, Grunt, Gulp and Composer installed. 
+In order to work with this plugin, you must have Node, Grunt, Gulp and Composer installed. 
 
 ##Environment Setup
 
