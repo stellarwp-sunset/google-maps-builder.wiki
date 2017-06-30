@@ -2,7 +2,7 @@ In order to work with this plugin, you must have Node, Grunt, Gulp and Composer 
 
 ##Environment Setup
 
-If you're using VVV or Pressmatic then you most likely won't need to perform these one time steps. If not, you may need to perform the following:
+If you're using VVV or Local by Flywheel then you most likely won't need to perform these one time steps. If not, you may need to perform the following:
 
 * If not already install on your computer, install Node, NPM, and grunt-cli globally if not already installed.
     * [https://github.com/joyent/node/wiki/installing-node.js-via-package-manager](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager)
