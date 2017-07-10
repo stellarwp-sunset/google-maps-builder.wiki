@@ -1,4 +1,4 @@
-##Introduction
+## Introduction
 
 Maps Builder is a WordPress plugin that has both free and pro versions. In the past, to fix a bug or make a change shared by both plugins you had to make your changes in 2 locations, often times by copying and pasting your code from one repo to the other. This was prone to errors, cumbersome, and time consuming.
 
