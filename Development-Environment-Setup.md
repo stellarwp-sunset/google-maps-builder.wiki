@@ -1,6 +1,6 @@
 In order to work with this plugin, you must have Node, Grunt, Gulp and Composer installed. 
 
-##Environment Setup
+## Environment Setup
 
 If you're using VVV or Local by Flywheel then you most likely won't need to perform these one time steps. If not, you may need to perform the following:
 
@@ -16,7 +16,7 @@ If you're using VVV or Local by Flywheel then you most likely won't need to perf
     * `npm install --global gulp-cli`
     * [https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md)
 
-##Localhost
+## Localhost
 
 When working with Maps Builder it's useful to have a separate environment for Free vs Pro. For instance, free development would take place on `mapsbuilderfree.dev` while pro development on `mapsbuilderpro.dev`. 
 
