@@ -9,7 +9,8 @@ This repo by itself will not do anything. We have separated Maps Builder into 3 
 In order to help collaborate, you'll need to setup your environment to merge these repos appropriately. 
 
 [Detailed steps to do this are here](https://github.com/WordImpress/Google-Maps-Builder/wiki/Development-Environment-Setup).
-##Useful Links
+
+## Useful Links
 
 * [Demo Website](http://mapsbuilder.wordimpress.com/)
 * [Sales Page](https://wordimpress.com/plugins/maps-builder-pro/)
