@@ -32,7 +32,7 @@ When working with Maps Builder it's useful to have a separate environment for Fr
 
 ## Special Note on OS X El Capitan‎
 For some reason there is no "/usr/local/bin/" by default in OSX now.
-Be sure to check if it exsists:
+Be sure to check if it exists:
 * `cd /usr/local/`
 * `ls`
 If "bin" isn't listed:
