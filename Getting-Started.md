@@ -16,9 +16,15 @@ All code that is shared between FREE and PRO is contained within [the Core libra
 
 **Where to Make Changes** 
 
-If the bug or feature you are working is shared functionality (both free and pro), make the change in the core repository. If it is pro-only feature make the change in the Pro repository. If it is a free-only functionality, make that change in the free repository. 
+If the bug or feature you are working on is shared functionality (both free and pro), make the change in the core repository. If it is pro-only feature make the change in the Pro repository. If it is a free-only functionality, make that change in the free repository. 
 
-When you make a change in the core repo, you will need to commit that change in the [core repository](https://github.com/WordImpress/Maps-Builder-Core). Then the changes you made will be synced when you run composer.
+**Staying Up to Date After a Core Commit**
+
+When a commit is made to the Core repository, the changes made will be synced when `composer update` is run from the root directory of the Free or Pro plugin.
+
+**Staying Up to Date After a Free/Pro Commit**
+
+When a commit is made to the Free or Pro repositories, the changes made will be synced when `git pull` is run from the root directory of the Free or Pro plugin.
 
 ## PHP
 Besides the main class, any class that is shared between free and pro is declared in the core repo and extended in the plugin.
