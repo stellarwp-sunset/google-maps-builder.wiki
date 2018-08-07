@@ -2,9 +2,9 @@ Welcome to the Maps Builder wiki! This plugin is the most flexible, robust, and 
 
 ## Collaborators
 This repo by itself will not do anything. We have separated Maps Builder into 3 repos:
-* Core
-* Free
-* Pro
+* [Core](https://github.com/WordImpress/Maps-Builder-core)
+* [Free](https://github.com/WordImpress/Google-Maps-Builder)
+* [Pro](https://github.com/WordImpress/Maps-Builder-Pro)
 
 In order to help collaborate, you'll need to setup your environment to merge these repos appropriately. 
 
