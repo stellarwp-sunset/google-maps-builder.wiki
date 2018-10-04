@@ -34,7 +34,7 @@ gulp
 
 Development of core functionality is best handled as part of a local WordPress site such as `mapsbuilderfree.test` or `mapsbuilderpro.test`. The instructions below assume that a free or pro site has already been set up using the instructions above.
 
-To set up Maps Build Core for local development, the `vendor/wordimpress/maps-builder-core` directory installed by Composer must be deleted so that the Maps Builder Core Git repo can be cloned in its place.
+To set up Maps Build Core for local development, the `maps-builder-core` directory installed by Composer must be deleted from the `vendor/wordimpress/` directory. Then the Maps Builder Core Git repo can be cloned in its place.
 
 From the root of the local WordPress installation:
 
