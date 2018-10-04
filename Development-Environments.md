@@ -46,4 +46,4 @@ cd maps-builder-core
 composer install
 ```
 
-Now the `maps-builder-core` directory is a Git repository, and changes may be pushed to or pulled from the Maps Builder Pro repo on GitHub.
+Now the `maps-builder-core` directory is a Git repository, and changes may be pushed to or pulled from the Maps Builder Core repo on GitHub.
