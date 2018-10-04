@@ -6,7 +6,7 @@ Install Composer: https://getcomposer.org/doc/00-intro.md#installation-linux-uni
 
 If using the "El Capitan‎" OS, see notes below before installing.
 
-In OS X El Capitan, there may not be a "/usr/local/bin/" created by default. Be sure to check if it exists:
+In OS X El Capitan, there may not be a `/usr/local/bin/` created by default. Be sure to check if it exists:
 
 - `cd /usr/local/`
 - `ls`
