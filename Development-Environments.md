@@ -1,6 +1,6 @@
 The instructions below will help in setting up a local development environment for contributing to the free, pro, and core repositories.
 
-## Maps Builder Free Development
+## Maps Builder Free Environment
 
 Development of the free plugin is best handled in a local WordPress site such as `mapsbuilderfree.test`.
 
@@ -15,7 +15,7 @@ npm install
 gulp
 ```
 
-## Maps Builder Pro Development
+## Maps Builder Pro Environment
 
 Development of the pro plugin is best handled in a local WordPress site such as `mapsbuilderpro.test`.
 
@@ -30,7 +30,7 @@ npm install
 gulp
 ```
 
-## Maps Builder Core Development
+## Maps Builder Core Environment
 
 Development of core functionality is best handled as part of a local WordPress site such as `mapsbuilderfree.test` or `mapsbuilderpro.test`. The instructions below assume that free or pro site has already been set up using the instructions above.
 
