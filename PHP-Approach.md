@@ -1,5 +1,3 @@
-## PHP
-
 Besides the main class, any class that is shared between free and pro is declared in the core repo and extended in the plugin.
 
 All shared views are in the Core library. Actions have been added to them for adding additional markup in free and pro. This will also facilitate add-on development.
