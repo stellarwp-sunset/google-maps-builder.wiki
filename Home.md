@@ -1,18 +1,23 @@
-Welcome to the Maps Builder wiki! This plugin is the most flexible, robust, and easy to use WordPress plugin for creating powerful Google Maps directly on your website.
+## Introduction
 
-## Collaborators
-This repo by itself will not do anything. We have separated Maps Builder into 3 repos:
-* [Core](https://github.com/WordImpress/Maps-Builder-core)
-* [Free](https://github.com/WordImpress/Google-Maps-Builder)
-* [Pro](https://github.com/WordImpress/Maps-Builder-Pro)
+Google Maps Builder is the most flexible, robust, and easy-to-use WordPress plugin for creating powerful Google Maps directly on your website.
 
-In order to help collaborate, you'll need to setup your environment to merge these repos appropriately. 
+## Plugin Architecture
 
-[Detailed steps to do this are here >](https://github.com/WordImpress/Google-Maps-Builder/wiki/DEV-Environment-Setup)
+Google Maps Builder is a WordPress plugin that has both free and pro versions. In the early days, modifying functionality shared by both plugins required changes in two locations, often by copying and pasting code from one repo to the other. This was prone to errors, cumbersome, and time-consuming.
 
-## Useful Links
+In version 2.1+ the plugin architecture changed in such a way that it makes it possible to make changes in both versions without having to copy and paste changes from one to the other. 
 
-* [Demo Website](http://mapsbuilder.wordimpress.com/)
-* [Sales Page](https://wordimpress.com/plugins/maps-builder-pro/)
-* [WordPress.org Page](https://wordpress.org/plugins/google-maps-builder/)
-* [Documentation](https://wordimpress.com/documentation/maps-builder-pro/)
+## The Repositories
+
+All code that is shared between the free and pro plugins is contained within the core repository. This shared functionality is then included in both the free and pro plugins via Composer.
+
+- [Maps Builder Core](https://github.com/WordImpress/Maps-Builder-Core)
+- [Maps Builder Free](https://github.com/WordImpress/Google-Maps-Builder)
+- [Maps Builder Pro](https://github.com/WordImpress/Maps-Builder-Pro)
+
+## How to Contribute
+
+* If the issue you are working on is shared functionality (both free and pro), then make the change in [Maps Builder Core](https://github.com/WordImpress/Maps-Builder-Core).
+* If it is a free-only functionality, make that change in the [Maps Builder Free](https://github.com/WordImpress/Google-Maps-Builder). 
+* If it is pro-only functionality, then make the change in the [Maps Builder Pro](https://github.com/WordImpress/Maps-Builder-Pro).
