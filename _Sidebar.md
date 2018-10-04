@@ -1,10 +1,16 @@
+### Google Maps Builder
+
 * [[Home|Home]]
 
-### Development
+### Local Development
 
 * [[Prerequisites|Prerequisites]]
-* [[Local Development|Local Development]]
-* [[Grunt Tasks|Grunt Tasks]]
+* [[Development Environments|Development Environments]]
+
+### Developer Notes
+
 * [[PHP Approach|PHP Approach]]
 * [[JS Approach|JS Approach]]
 * [[CSS Approach|CSS Approach]]
+* [[Grunt Tasks|Grunt Tasks]]
+
