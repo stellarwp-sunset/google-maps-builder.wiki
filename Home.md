@@ -18,6 +18,6 @@ All code that is shared between the free and pro plugins is contained within the
 
 ## How to Contribute
 
-* If the issue you are working on is shared functionality (both free and pro), then make the change in [Maps Builder Core](https://github.com/WordImpress/Maps-Builder-Core).
-* If it is a free-only functionality, make that change in the [Maps Builder Free](https://github.com/WordImpress/Google-Maps-Builder). 
-* If it is pro-only functionality, then make the change in the [Maps Builder Pro](https://github.com/WordImpress/Maps-Builder-Pro).
+* If it is a free-only functionality, then set up an environment for [Maps Builder Free](https://github.com/impress-org/google-maps-builder/wiki/Development-Environments#maps-builder-free-development). 
+* If it is pro-only functionality, then set up an environment for [Maps Builder Pro](https://github.com/impress-org/google-maps-builder/wiki/Development-Environments#maps-builder-pro-development).
+* If the issue involves shared functionality (both free and pro), then set up an environment for [Maps Builder Core](https://github.com/impress-org/google-maps-builder/wiki/Development-Environments#maps-builder-core-development).
